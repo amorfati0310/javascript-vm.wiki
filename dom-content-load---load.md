@@ -12,6 +12,24 @@
   document.addEventListener("DOMContentLoaded", function(event) {
      init();
   });
+
+
+참고 크로스 브라우징 
+if (document.addEventListener) { 
+   document.addEventListener("DOMContentLoaded", function () { 
+   document.removeEventListener("DOMContentLoaded", arguments.callee, false); 
+   domReady(); }, false); 
+} 
+// Internet Explorer 
+else if (document.attachEvent) { 
+document.attachEvent("onreadystatechange", function () {
+ if (document.readyState === "complete") { 
+document.detachEvent("onreadystatechange", arguments.callee); 
+domReady(); 
+} }); } 
+//DOM이 모두 로드 되었을 때 function domReady () { //처리할 내용 }
+
+
 ```
 
 load가 된 후에는 어떤 것을 사용하는 것이 좋을까 
