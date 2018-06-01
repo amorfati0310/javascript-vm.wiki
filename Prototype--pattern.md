@@ -16,3 +16,6 @@ Health.prototype.showHealth = fucntion(){
 
 Prototype 과 new 키워드 
 __proto 라는 속성이 있습니다. -> 컨스트럭터와 prototype 메소드들을 속성에서 가지고 있다. 
+
+프로토타입을 찾아보니 프로그래밍에 js만 적용되는 패턴이 아니고 기존에 나와 있던 패턴였다.
+* [프로토타입패턴](https://ko.wikipedia.org/wiki/%ED%94%84%EB%A1%9C%ED%86%A0%ED%83%80%EC%9E%85_%ED%8C%A8%ED%84%B4)
