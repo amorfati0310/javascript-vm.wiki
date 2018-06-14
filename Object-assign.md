@@ -18,5 +18,23 @@ Class Point {
     }
 이런 부분을 constructor(Object.assign(this, {x,y})로 할당할 수 있다.
 ```
-2.
-3.
+2.prototype Pattern 
+
+```javascript
+   MyClass.prototype.foo = function (arg1, arg2) {
+        ...
+    };
+
+
+   Object.assign(MyClass.prototype, {
+        foo(arg1, arg2) {
+            ...
+        }
+    });
+
+
+```
+3. copy obj 
+
+Object.assign({ __proto__: obj.__proto__ }, obj);
+Object.assign({}, obj) only ownProperty copy
