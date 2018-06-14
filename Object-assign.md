@@ -36,5 +36,7 @@ Class Point {
 ```
 3. copy obj 
 
+``` javascript
 Object.assign({ __proto__: obj.__proto__ }, obj);
 Object.assign({}, obj) only ownProperty copy
+```
