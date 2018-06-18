@@ -32,7 +32,7 @@ observable notify와 비슷 emit에서 eventName과 data을 보내주는 것과 
 ```
 능동적으로 렌더링을 한다. data를 직접 넣어준다. 이게 맞는 건지 ?
 
-```
+```javascript
 document.addEventListener("DOMContentLoaded", (e)=> {
   console.log("DOM fully loaded and parsed");
   // rendering 
