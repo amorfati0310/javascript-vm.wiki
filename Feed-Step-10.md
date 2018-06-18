@@ -13,3 +13,21 @@ controller 의 이런 메서드들이 어디서 어떻게 불리는지 알수가
 문제는 인식했는데 어떻게 해결할 수 있을까?.? ... 
 
 observable notify와 비슷 emit에서 eventName과 data을 보내주는 것과 짜본 observable 패턴에서도 data, type type으로  method를 구분시키는 것 많이 흡사 함
+
+
+```js
+  initRender(){
+    this.vendingMachineViewInitRender()
+    this.walletViewInitRender()
+  }
+  vendingMachineViewInitRender(){
+    const snackList = this.vendingMachine.getSnackList()
+    this.vendingMachineView.initRender(snackList)    
+  }
+  walletViewInitRender(){
+    const myMoney  = this.wallet.getMyMoney();
+    const toatlMoney = this.wallet.getTotalMoney()
+    this.walletView.initRender(myMoney, toatlMoney);
+  }
+```
+능동적으로 렌더링을 한다. data를 직접 넣어준다. 이게 맞는 건지 ?
