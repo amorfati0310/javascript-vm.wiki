@@ -10,4 +10,6 @@ controller 의 이런 메서드들이 어디서 어떻게 불리는지 알수가
 피드 내 생각 
 1. ㅇㅇ bind되거나  observable로 한 부분은 어떻게 얽혀있는지가 보인다. 그런데 지금 코드에서는 emit을 하는 부분이 다 model이랑 view에서만 나타나져 있다. 컨트롤러에서 파악하기 어려운 문제가 있다 
 
+문제는 인식했는데 어떻게 해결할 수 있을까?.? ... 
+
 observable notify와 비슷 emit에서 eventName과 data을 보내주는 것과 짜본 observable 패턴에서도 data, type type으로  method를 구분시키는 것 많이 흡사 함
